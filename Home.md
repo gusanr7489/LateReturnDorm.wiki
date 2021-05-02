@@ -3,6 +3,7 @@
 
 [TOC]
 # 목차
+\{:toc}
 ## 0. [HOME](https://github.com/gusanr7489/LateReturnDorm/wiki)
  
 ## 1. [서비스](https://github.com/gusanr7489/LateReturnDorm/wiki)
