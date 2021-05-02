@@ -1,6 +1,8 @@
 ## 기숙사 늦은귀관 신청 프로그램
 ![기숙사](https://cdn.pixabay.com/photo/2020/02/02/20/26/famu-4814068_1280.jpg)
 
+\{:toc}
+
 # 목차
 ## 0. [HOME](https://github.com/gusanr7489/LateReturnDorm/wiki)
  
@@ -8,7 +10,7 @@
 > + 서비스 상세
 
 ## 2. [역할분담](https://github.com/gusanr7489/LateReturnDorm/wiki)
-> + 강현묵:
+> + 강현묵:   
 박동건: 
 
 ## 3. [설계](https://github.com/gusanr7489/LateReturnDorm/wiki)
