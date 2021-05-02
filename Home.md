@@ -5,14 +5,14 @@
 # 목차   
 ## 0. [HOME](#HOME)
  
-## 1. [서비스](https://github.com/gusanr7489/LateReturnDorm/wiki)
+## 1. [서비스](#서비스)
 > + 서비스 상세
 
-## 2. [역할분담](https://github.com/gusanr7489/LateReturnDorm/wiki)
+## 2. [역할분담](#역할분담)
 > + 강현묵:   
 박동건: 
 
-## 3. [설계](https://github.com/gusanr7489/LateReturnDorm/wiki)
+## 3. [설계](#설계)
 > + CRUD 함수 
 파일 저장    
 불러오기 함수   
