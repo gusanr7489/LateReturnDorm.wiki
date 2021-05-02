@@ -1,9 +1,8 @@
 ## 기숙사 늦은귀관 신청 프로그램
 ![기숙사](https://cdn.pixabay.com/photo/2020/02/02/20/26/famu-4814068_1280.jpg)
 
-[TOC]
-# 목차
-\{:toc}
+
+# [TOC]목차
 ## 0. [HOME](https://github.com/gusanr7489/LateReturnDorm/wiki)
  
 ## 1. [서비스](https://github.com/gusanr7489/LateReturnDorm/wiki)
