@@ -2,8 +2,8 @@
 ![기숙사](https://cdn.pixabay.com/photo/2020/02/02/20/26/famu-4814068_1280.jpg)
 
 
-# [TOC]목차
-## 0. [HOME](https://github.com/gusanr7489/LateReturnDorm/wiki)
+[목차](#목차)
+[0. HOME](#HOME)
  
 ## 1. [서비스](https://github.com/gusanr7489/LateReturnDorm/wiki)
 > + 서비스 상세
