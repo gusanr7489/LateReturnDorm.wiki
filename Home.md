@@ -33,6 +33,7 @@
 복귀시간 입력 함수   
 학번 검색기능 함수  
 11시이후 귀관 검색 함수
+Menu Driven Program을 위한 Menu 함수
 
 **구조체**   
 >이름 (string)   
