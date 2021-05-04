@@ -40,8 +40,8 @@ Menu Driven Program을 위한 Menu 함수
 **구조체**   
 >이름 (string)   
 학번 (int)  
-호실 (int)
-늦귀 사유 (string)
+호실 (int)  
+늦귀 사유 (string)  
 신청시간 (string)  
 귀가시간 (string)  
 머무르는 장소(string)  
